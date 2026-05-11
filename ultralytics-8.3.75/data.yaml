@@ -1,0 +1,7 @@
+train:D:\database\images  # 训练集train images (relative to 'path') 4 images
+val: D:\database\images  # 验证集val images (relative to 'path') 4 images
+
+nc: 2
+
+# 几个类别class names
+names: ['右转弯','左转弯']
